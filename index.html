@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda Aurora: moda, hogar y tecnología en El Salvador.">
+    <title>Tienda Aurora | Moda, hogar y tecnología</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <a class="marca" href="./index.html">Tienda Aurora</a>
+
+        <nav class="menu" aria-label="Menú principal">
+            <a href="./index.html#ofertas">Ofertas</a>
+            <a href="./index.html#categorias">Categorías</a>
+            <a href="./productos.html">Productos</a>
+            <a href="./inscripcion.html">Inscríbete</a>
+        </nav>
+    </header>
+    <main>
+        <section class="banner" id="ofertas">
+            <h1>Ofertas de temporada</h1>
+            <p>Descubre descuentos en moda, hogar y tecnología.</p>
+            <a class="boton-banner" href="./productos.html">Ver productos</a>
+        </section>
+
+        <section class="seccion" id="categorias">
+            <h2>Categorías</h2>
+            <ul class="categorias">
+                <li>Moda</li>
+                <li>Hogar</li>
+                <li>Tecnología</li>
+            </ul>
+        </section>
+    </main>
+    <footer class="pie">
+        <p>© 2026 Tienda Aurora</p>
+        <p>Moda, hogar y tecnología en El Salvador.</p>
+        <p>Hecha por Silvana ☀️</p>
+    </footer>
+    <script>
+        const formulario = document.querySelector("#formulario-ofertas");
+        const mensaje = document.querySelector("#mensaje-inscripcion");
+
+        formulario.addEventListener("submit", function (evento) {
+            evento.preventDefault();
+            mensaje.textContent = "¡Listo! Completaste el formulario de prueba.";
+        });
+    </script>
+</body>
+
+</html>

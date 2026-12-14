@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda Aurora: moda, hogar y tecnología en El Salvador.">
+    <title>Tienda Aurora | Moda, hogar y tecnología</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <a class="marca" href="./index.html">Tienda Aurora</a>
+
+        <nav class="menu" aria-label="Menú principal">
+            <a href="./index.html#ofertas">Ofertas</a>
+            <a href="./index.html#categorias">Categorías</a>
+            <a href="./productos.html">Productos</a>
+            <a href="./inscripcion.html">Inscríbete</a>
+        </nav>
+    </header>
+    <main>
+        <section class="seccion" id="inscripcion">
+            <h1>Inscríbete para recibir ofertas</h1>
+
+            <form class="formulario" id="formulario-ofertas">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input id="correo" name="correo" type="email" autocomplete="email" required>
+
+                <button class="boton-banner" type="submit">Inscribirme</button>
+                <p id="mensaje-inscripcion" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer class="pie">
+        <p>© 2026 Tienda Aurora</p>
+        <p>Moda, hogar y tecnología en El Salvador.</p>
+        <p>Hecha por Silvana ☀️</p>
+    </footer>
+    <script>
+        const formulario = document.querySelector("#formulario-ofertas");
+        const mensaje = document.querySelector("#mensaje-inscripcion");
+
+        formulario.addEventListener("submit", function (evento) {
+            evento.preventDefault();
+            mensaje.textContent = "¡Listo! Completaste el formulario de prueba.";
+        });
+    </script>
+</body>
+
+</html>

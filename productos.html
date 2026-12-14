@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda Aurora: moda, hogar y tecnología en El Salvador.">
+    <title>Tienda Aurora | Moda, hogar y tecnología</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <a class="marca" href="./index.html">Tienda Aurora</a>
+
+        <nav class="menu" aria-label="Menú principal">
+            <a href="./index.html#ofertas">Ofertas</a>
+            <a href="./index.html#categorias">Categorías</a>
+            <a href="./productos.html">Productos</a>
+            <a href="./inscripcion.html">Inscríbete</a>
+        </nav>
+    </header>
+    <main>
+        <section class="seccion" id="productos">
+            <h1>Productos destacados</h1>
+
+            <div class="productos">
+                <article class="producto">
+                    <img src="./img/blusa-lino.png" alt="Blusa beige de lino de manga corta">
+                    <h3>Blusa de lino</h3>
+                    <p>Blusa ligera de manga corta.</p>
+                    <p class="precio">$24.99</p>
+                </article>
+
+                <article class="producto">
+                    <img src="./img/juego-sabanas.png" alt="Juego de sábanas blancas dobladas">
+                    <h3>Juego de sábanas</h3>
+                    <p>Juego de microfibra para cama matrimonial.</p>
+                    <p class="precio">$34.99</p>
+                </article>
+
+                <article class="producto">
+                    <img src="./img/audifonos.png" alt="Audífonos inalámbricos blancos en su estuche de carga">
+                    <h3>Audífonos inalámbricos</h3>
+                    <p>Incluyen estuche de carga.</p>
+                    <p class="precio">$39.99</p>
+                </article>
+
+                <article class="producto">
+                    <img src="./img/bolso-mano.png" alt="Bolso de mano beige con correa">
+                    <h3>Bolso de mano</h3>
+                    <p>Bolso color beige con correa ajustable.</p>
+                    <p class="precio">$29.99</p>
+                </article>
+
+                <article class="producto">
+                    <img src="./img/lampara-mesa.png" alt="Lámpara de mesa encendida con pantalla crema">
+                    <h3>Lámpara de mesa</h3>
+                    <p>Lámpara con luz cálida para escritorio o mesa de noche.</p>
+                    <p class="precio">$32.99</p>
+                </article>
+
+                <article class="producto">
+                    <img src="./img/parlante-bluetooth.png" alt="Parlante Bluetooth portátil de color negro">
+                    <h3>Parlante Bluetooth</h3>
+                    <p>Parlante portátil con batería recargable.</p>
+                    <p class="precio">$27.99</p>
+                </article>
+
+                <article class="producto">
+                    <img src="./img/sneakers-blancos.png" alt="Par de tenis blancos con cordones">
+                    <h3>sneakers blancos</h3>
+                    <p>sneakers casuales con suela de goma para uso diario.</p>
+                    <p class="precio">$34.99</p>
+                </article>
+
+                <article class="producto">
+                    <img src="./img/tazas-pastel.png" alt="Cuatro tazas de cerámica en tonos pastel">
+                    <h3>Set de tazas de cerámica</h3>
+                    <p>Cuatro tazas en tonos pastel para café o té.</p>
+                    <p class="precio">$19.99</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="pie">
+        <p>© 2026 Tienda Aurora</p>
+        <p>Moda, hogar y tecnología en El Salvador.</p>
+        <p>Hecha por Silvana ☀️</p>
+    </footer>
+    <script>
+        const formulario = document.querySelector("#formulario-ofertas");
+        const mensaje = document.querySelector("#mensaje-inscripcion");
+
+        formulario.addEventListener("submit", function (evento) {
+            evento.preventDefault();
+            mensaje.textContent = "¡Listo! Completaste el formulario de prueba.";
+        });
+    </script>
+</body>
+
+</html>
